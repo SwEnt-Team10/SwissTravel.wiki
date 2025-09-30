@@ -1,0 +1,1 @@
+Inspired by the [SwEnt documentation](https://github.com/swent-epfl/public/blob/main/bootcamp/docs/CommitMessages.md)
