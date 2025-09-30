@@ -1,3 +1,4 @@
+# Branch Naming Conventions
 ## Basic Rules
 
 1. Lowercase and Hyphen-separated\
