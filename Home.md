@@ -1,4 +1,4 @@
-# 🇨🇭 SwissTravel Wiki Home
+# 🇨🇭 SwissTravel Wiki
 
 Welcome to the SwissTravel Wiki.  
 Here you’ll find all decisions, processes, and meeting notes.  
