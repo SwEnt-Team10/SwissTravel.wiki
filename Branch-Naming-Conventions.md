@@ -4,7 +4,7 @@
 1. Lowercase and Hyphen-separated\
 Stick to lowercase for branch names and use hyphens to separate words. For instance, `feature/new-login` or `bugfix/header-styling`.
 2. Alphanumeric Characters\
-Use only alphanumeric characters (a-z, A-Z, 0–9) and hyphens. Avoid punctuation, spaces, underscores, or any non-alphanumeric character.
+Use only alphanumeric characters (a-z, 0–9) and hyphens. Avoid punctuation, spaces, underscores, or any non-alphanumeric character.
 3. No Continuous Hyphens\
 Do not use continuous hyphens. `feature--new-login` can be confusing and hard to read.
 4. No Trailing Hyphens\
