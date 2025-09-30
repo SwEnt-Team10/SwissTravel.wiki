@@ -1,4 +1,5 @@
-# [🇨🇭 SwissTravel Wiki](./Home.md)
+# 🇨🇭 SwissTravel Wiki
+[🏠 Home](./Home.md)
 
 ## 📚 Processes
 - [Code Review Processes](./CodeReview.md)
