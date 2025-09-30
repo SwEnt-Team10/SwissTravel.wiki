@@ -40,3 +40,5 @@ Closes #56
 
 - [Chris Beams' guide on writing good commit messages](https://chris.beams.io/posts/git-commit/)
 - [Conventional Commits specification](https://www.conventionalcommits.org/en/v1.0.0/)
+
+>Inspired by the [SwEnt documentation](https://github.com/swent-epfl/public/blob/main/bootcamp/docs/CommitMessages.md)
