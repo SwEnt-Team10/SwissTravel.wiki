@@ -3,7 +3,7 @@
 
 ### 📚 Processes
 - [Code Review Processes](./Code-Review-Processes)
-- [Communication Protocol](./Communication-Protocol)
+- [Conflict Communication Protocol](./Conflict-Communication-Protocol)
 - [Branch Naming Conventions](./Branch-Naming-Conventions)
 - [Commit Conventions](./Commit-Conventions)
 
