@@ -12,3 +12,13 @@ Use this page as the entry point to navigate to specific sections.
 
 ## 🗂 Sprint Meeting Notes
 - [Sprint 1](./Sprint-1)  
+
+## 🚀 Sprint SM/PO Order
+The current week's SM will be next week's PO. The list loops.
+- Arnaud
+- Justin
+- Lionel
+- Dylan
+- Vincent
+- Elliott
+- Adrien
