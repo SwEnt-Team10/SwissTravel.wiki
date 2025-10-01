@@ -14,12 +14,8 @@ For **Change** and **Important Change**, always provide:
 
 ### Examples of Reviews
 
-| First Header  |
-| ------------- |
-| - **Comment**\ |
-| You did a great job here! |
-
-
+- **Comment**\
+You did a great job here!
 
 - **Change (or Important Change)**\
 Problem:\
