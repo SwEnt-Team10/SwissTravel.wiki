@@ -14,17 +14,17 @@ For **Change** and **Important Change**, always provide:
 
 ### Examples of Reviews
 
-- **Comment**\
+>**Comment**\
 You did a great job here!
 
-- **Change (or Important Change)**\
+>**Change (or Important Change)**\
 Problem:\
 The string `val googleId = "..."` should be declared as a constant.\
 Fix:\
 Change: `val googleId = "..."`
 to: `const val GOOGLE_ID = "..."`
 
-- **Question**\
+>**Question**\
 What does the function "`changeId`" actually do in the code? Can you add a short comment or rename it to make intent clearer?
 
 ---
@@ -43,16 +43,16 @@ A pull request should follow the same convention as a commit message:
 
 ### Examples of Pull Requests
 
-- **Feat**\
+>**Feat**\
 This PR introduces a login screen to the application.
-  - Added a file for the screen  
-  - Added a ViewModel  
-  - Updated the main screen to include the login screen  
+>- Added a file for the screen  
+>- Added a ViewModel  
+>- Updated the main screen to include the login screen  
 
-- **Fix**\
+>**Fix**\
 This PR corrects the function `EncodingTodos` by improving the algorithm to make it more robust.
 
-- **Chore**\
+>**Chore**\
 This PR adds dependencies for ...
 
 
