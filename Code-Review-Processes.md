@@ -13,27 +13,21 @@ For **Change** and **Important Change**, always provide:
 2. A Fix section suggesting how to solve it  
 
 ### Examples of Reviews
-```
-**Comment**
+
+- **Comment**\
 You did a great job here!
-```
 
-```
-**Change (or Important Change)**
-Problem
-The string val googleId = "..." should be declared as a constant.
 
-Fix
-Change:
-val googleId = "..."
-to:
-const val GOOGLE_ID = "..."
-```
 
-```
-**Question**
+- **Change (or Important Change)**\
+Problem:\
+The string val googleId = "..." should be declared as a constant.\
+Fix:\
+Change: val googleId = "..."\
+to: const val GOOGLE_ID = "..."
+
+- **Question**\
 What does the function "changeId" actually do in the code? Can you add a short comment or rename it to make intent clearer?
-```
 
 ---
 
@@ -51,23 +45,23 @@ A pull request should follow the same convention as a commit message:
 
 ### Examples of Pull Requests
 
-```
+
 **Feat**  
 This PR introduces a login screen to the application.  
 - Added a file for the screen  
 - Added a ViewModel  
 - Updated the main screen to include the login screen  
-```
 
-```
+
+
 **Fix**  
 This PR corrects the function `EncodingTodos` by improving the algorithm to make it more robust.
-```
 
-```
+
+
 **Chore**  
 This PR adds dependencies for ...
-```
+
 
 ## Additional Notes
 - If you really have nothing to say, a simple LGTM (“looks good to me”) is acceptable — but use it only for very small PRs that truly need no discussion.
