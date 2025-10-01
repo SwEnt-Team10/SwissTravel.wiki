@@ -14,7 +14,7 @@ Use this page as the entry point to navigate to specific sections.
 - [Sprint 1](./Sprint-1)  
 
 ## 🚀 Sprint SM/PO Order
-The current sprint's SM will be next sprint's PO. The number next to the name are the sprints for which that person will be SM.
+The Scrum Master (SM) of the current sprint will serve as the Product Owner (PO) in the following sprint. The numbers next to each name indicate the sprints in which that person is Scrum Master.
 - Arnaud - 1, 8
 - Justin - 2, 9
 - Lionel - 3, 10
