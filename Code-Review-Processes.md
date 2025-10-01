@@ -17,7 +17,7 @@ For **Change** and **Important Change**, always provide:
 >**Comment**\
 You did a great job here!
 
->**Change (or Important Change)**\
+>**Change** (or **Important Change**)\
 Problem:\
 The string `val googleId = "..."` should be declared as a constant.\
 Fix:\
