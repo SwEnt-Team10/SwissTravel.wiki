@@ -16,7 +16,11 @@ The name should be descriptive and concise, ideally reflecting the work done on 
 Using prefixes in branch names helps to quickly identify the purpose of the branches. Here are some common types of branches with their corresponding prefixes:
 - **Feature Branches:** These branches are used for developing new features. Use the prefix `feature/`. For instance, `feature/login-system`.
 - **Fix Branches:** These branches are used to fix bugs in the code. Use the prefix `fix/`. For example, `fix/header-styling`.
-- **Documentation Branches:** These branches are used to write, update, or fix documentation eg. the `README.md` file. Use the prefix `docs/`. For instance, `docs/api-endpoints`.
+- **Chore Branches:** These branches are used for maintenance tasks that are not features or bug fixes.  
+  Examples include updating dependencies, refactoring code, improving build scripts, or updating documentation (e.g., the `README.md` file).  
+  Use the prefix `chore/`.  
+  For instance, `chore/update-dependencies` or `chore/readme-fixes`.
+
 
 ## Further Reading
 - [Naming conventions for Git Branches — a Cheatsheet](https://medium.com/@abhay.pixolo/naming-conventions-for-git-branches-a-cheatsheet-8549feca2534)
