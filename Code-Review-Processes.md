@@ -1,4 +1,4 @@
-# Pull Requests & Code Review Process
+# Code Review Process & Pull Requests
 
 ## Code Review Process
 
