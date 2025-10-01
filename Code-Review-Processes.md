@@ -46,7 +46,8 @@ A pull request should follow the same convention as a commit message:
   - A list of bullet points.  
     - If using bullet points, the PR should begin with a brief sentence explaining what the change introduces.
 
->Note: *Chores* are used for maintenance tasks that are not features or bug fixes.
+> [!NOTE]
+> *Chores* are used for maintenance tasks that are not features or bug fixes.
 
 ### Examples of Pull Requests
 
