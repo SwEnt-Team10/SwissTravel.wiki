@@ -1,33 +1,56 @@
-# Pull Request
-A pull request should follow the same convention as a commit message: the title must start with either Fix, Feat or Chores.
+# Pull Requests & Code Review Process
 
-The description can be written as a short paragraph or as a list of bullet points.
-If you choose bullet points, the PR should begin with a brief sentence explaining what the change introduces.
-Chores are used for maintenance tasks that are not features or bug fixes.
+## Pull Requests
 
-### Examples of pull requests
-```markdown
-Feat
-This PR introduces a login screen to the application.
-Added a file for the screen
-Added a ViewModel
-Updated the main screen to include the login screen
-```
+A pull request should follow the same convention as a commit message:  
+- The title must start with either **Fix**, **Feat**, or **Chore**.  
+- The description can be:
+  - A short paragraph, or
+  - A list of bullet points.  
+    - If using bullet points, the PR should begin with a brief sentence explaining what the change introduces.
 
->Fix
->This PR corrects the function EncodingTodos by improving the algorithm to make it more robust.
+>Note: *Chores* are used for maintenance tasks that are not features or bug fixes.
 
-Chores
-This PR adds dependecies for ...
+### Examples of Pull Requests
 
-Code Review Process
-There are four tags available when reviewing code: Comment, Change, Important Change, and Question.
+**Feat**  
+This PR introduces a login screen to the application.  
+- Added a file for the screen  
+- Added a ViewModel  
+- Updated the main screen to include the login screen  
 
-Comment → Use this to compliment the code or make an optional suggestion.
-Change → Use this for minor issues that should be addressed (e.g., replacing var with val).
-Important Change → Use this for critical issues that must be fixed immediately.
-Question → Use this when something in the code is unclear to the reviewer.
+**Fix**  
+This PR corrects the function `EncodingTodos` by improving the algorithm to make it more robust.  
 
-For Change and Important Change, always provide:
-A Problem section describing the issue
-A Fix section suggesting how to solve it
+**Chore**  
+This PR adds dependencies for ...
+
+---
+
+## Code Review Process
+
+There are four tags available when reviewing code:  
+- **Comment:** Compliment the code or make an optional suggestion.  
+- **Change:** Minor issues that should be addressed (e.g., replacing `var` with `val`).  
+- **Important Change:** Critical issues that must be fixed immediately.  
+- **Question:** When something in the code is unclear to the reviewer.  
+
+For **Change** and **Important Change**, always provide:
+1. A Problem section describing the issue  
+2. A Fix section suggesting how to solve it  
+
+---
+
+### 💬 Examples of Reviews
+
+**Comment**  
+> You did a great job here!  
+
+**Change (or Important Change)**  
+**Problem**  
+The string `val googleId = "..."` should be declared as a constant.  
+
+**Fix**  
+Change  
+```kotlin
+val googleId = "..."
