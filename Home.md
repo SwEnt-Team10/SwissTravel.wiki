@@ -12,15 +12,15 @@ Use this page as the entry point to navigate to specific sections.
 
 ## 🗂 Sprint Meeting Notes
 - [Sprint 1](./Sprint-1)
-- [Sprint 1](./Sprint-2)
-- [Sprint 1](./Sprint-3)
-- [Sprint 1](./Sprint-4)
-- [Sprint 1](./Sprint-5)
-- [Sprint 1](./Sprint-6)
-- [Sprint 1](./Sprint-7)
-- [Sprint 1](./Sprint-8)
-- [Sprint 1](./Sprint-9)
-- [Sprint 1](./Sprint-10)
+- [Sprint 2](./Sprint-2)
+- [Sprint 3](./Sprint-3)
+- [Sprint 4](./Sprint-4)
+- [Sprint 5](./Sprint-5)
+- [Sprint 6](./Sprint-6)
+- [Sprint 7](./Sprint-7)
+- [Sprint 8](./Sprint-8)
+- [Sprint 9](./Sprint-9)
+- [Sprint 10](./Sprint-10)
 
 ## 🚀 Sprint SM/PO Order
 The Scrum Master (SM) of the current sprint will serve as the Product Owner (PO) in the following sprint. The numbers next to each name indicate the sprints in which that person is Scrum Master.
