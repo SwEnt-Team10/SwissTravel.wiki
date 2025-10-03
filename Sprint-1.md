@@ -1,3 +1,2 @@
-Stand Up 1 - Undocumented
-
-Sprint Review - Undocumented
+- Stand Up 1 - Undocumented
+- Sprint Review - Undocumented
