@@ -23,7 +23,7 @@ Use this page as the entry point to navigate to specific sections.
 - [Sprint 10](./Sprint-10)
 
 ## 🚀 Sprint SM/PO Order
-The Scrum Master (SM) of the current sprint will serve as the Product Owner (PO) in the following sprint. The numbers next to each name indicate the sprints in which that person is Scrum Master.
+The Scrum Master (SM) of the current sprint will serve as the Product Owner (PO) in the following sprint.
 - **Sprint 1**  
   - **SM:** Arnaud  
   - **PO:** —
