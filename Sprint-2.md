@@ -1,5 +1,6 @@
 ## Meeting Notes
 - Stand Up 1 - Undocumented
+- Stand Up 2 - Undocumented
 - Sprint Review - Undocumented
 
 ## Individual Reports
