@@ -1,6 +1,7 @@
 ## Meeting Notes
-- Stand Up 1 - Undocumented
 - Sprint Review - Undocumented
+- Stand Up 1 - Undocumented
+- Stand Up 2 - Undocumented
 
 ## Individual Reports
 - Adrien
