@@ -5,7 +5,7 @@ Here you’ll find all decisions, processes, and meeting notes.
 Use this page as the entry point to navigate to specific sections.  
 
 ## 📚 Processes
-- [Code Review Processes & Pull Requests](./Code-Review-Processes-&-Pull-Requests)
+- [Code Review Process & Pull Requests](./Code-Review-Process-&-Pull-Requests)
 - [Conflict Communication Protocol](./Conflict-Communication-Protocol) 
 - [Branch Naming Conventions](./Branch-Naming-Conventions) 
 - [Commit Conventions](./Commit-Conventions) 
