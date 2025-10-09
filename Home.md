@@ -57,3 +57,4 @@ The Scrum Master (SM) of the current sprint will serve as the Product Owner (PO)
 
 ## Other
 - [Figma Design File](https://www.figma.com/design/0RQw690x6tWNhUetN93N2F/SwissTravel-v1?node-id=0-1&t=lu0Hw7SuTYEYTrBg-1)
+- [Team Retrospective Sheet Template](https://docs.google.com/spreadsheets/d/19h5MmtfO24D9v-f_K-HWODS8QTwBExz6RZ7spFQkLQA/edit?gid=0#gid=0)
