@@ -12,6 +12,7 @@ Use this page as the entry point to navigate to specific sections.
 - [Individual Reports](./Individual-Reports)
 
 ## 🗂 Sprint Meeting Notes
+[access notes](https://docs.google.com/spreadsheets/d/1Vf0HkItwvx97RnhWdMernjyStJ2fKy4vMbH3ka3HGbM/edit?usp=sharing)
 - [Sprint 1](./Sprint-1)
 - [Sprint 2](./Sprint-2)
 - [Sprint 3](./Sprint-3)
