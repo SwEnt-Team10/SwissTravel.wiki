@@ -8,7 +8,8 @@ Use this page as the entry point to navigate to specific sections.
 - [Code Review Process & Pull Requests](./Code-Review-Process-&-Pull-Requests)
 - [Conflict Communication Protocol](./Conflict-Communication-Protocol) 
 - [Branch Naming Conventions](./Branch-Naming-Conventions) 
-- [Commit Conventions](./Commit-Conventions) 
+- [Commit Conventions](./Commit-Conventions)
+- [Individual Reports](./Individual-Reports)
 
 ## 🗂 Sprint Meeting Notes
 - [Sprint 1](./Sprint-1)
