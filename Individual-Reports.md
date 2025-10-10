@@ -7,4 +7,4 @@ Here are each team member's report.
 - Elliott
 - Justin
 - Lionel
-- Vincent
+- [Vincent](https://docs.google.com/spreadsheets/d/1lQaS0ZxRuZElEijaBnbQnde7eYzV9rZ55NNwZSnp1fk/edit?gid=0#gid=0)
