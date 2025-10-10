@@ -11,7 +11,7 @@ Use this page as the entry point to navigate to specific sections.
 - [Commit Conventions](./Commit-Conventions)
 
 ## 🗂 Sprint Meeting Notes
-- [Stand-Up Notes](https://docs.google.com/spreadsheets/d/1Vf0HkItwvx97RnhWdMernjyStJ2fKy4vMbH3ka3HGbM)
+- [Stand-Up Minutes](https://docs.google.com/spreadsheets/d/1Vf0HkItwvx97RnhWdMernjyStJ2fKy4vMbH3ka3HGbM)
 - [Team Retrospectives](https://docs.google.com/spreadsheets/d/19h5MmtfO24D9v-f_K-HWODS8QTwBExz6RZ7spFQkLQA)
 - [Individual Reports](./Individual-Reports)
 
