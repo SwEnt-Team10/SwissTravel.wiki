@@ -11,3 +11,7 @@
 - [Stand-Up Notes](https://docs.google.com/spreadsheets/d/1Vf0HkItwvx97RnhWdMernjyStJ2fKy4vMbH3ka3HGbM)
 - [Team Retrospectives](https://docs.google.com/spreadsheets/d/19h5MmtfO24D9v-f_K-HWODS8QTwBExz6RZ7spFQkLQA)
 - [Individual Reports](./Individual-Reports)
+
+
+### Other
+- [Figma Design File](https://www.figma.com/design/0RQw690x6tWNhUetN93N2F/SwissTravel-v1?node-id=0-1&t=lu0Hw7SuTYEYTrBg-1)
