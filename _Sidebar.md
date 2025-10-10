@@ -15,3 +15,4 @@
 
 ### Other
 - [Figma Design File](https://www.figma.com/design/0RQw690x6tWNhUetN93N2F/SwissTravel-v1?node-id=0-1&t=lu0Hw7SuTYEYTrBg-1)
+- [Architecture Diagram](./Architecture-Diagram)
