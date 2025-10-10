@@ -12,17 +12,8 @@ Use this page as the entry point to navigate to specific sections.
 - [Individual Reports](./Individual-Reports)
 
 ## 🗂 Sprint Meeting Notes
-[access notes](https://docs.google.com/spreadsheets/d/1Vf0HkItwvx97RnhWdMernjyStJ2fKy4vMbH3ka3HGbM/edit?usp=sharing)
-- [Sprint 1](./Sprint-1)
-- [Sprint 2](./Sprint-2)
-- [Sprint 3](./Sprint-3)
-- [Sprint 4](./Sprint-4)
-- [Sprint 5](./Sprint-5)
-- [Sprint 6](./Sprint-6)
-- [Sprint 7](./Sprint-7)
-- [Sprint 8](./Sprint-8)
-- [Sprint 9](./Sprint-9)
-- [Sprint 10](./Sprint-10)
+- [Stand-Up Notes](https://docs.google.com/spreadsheets/d/1Vf0HkItwvx97RnhWdMernjyStJ2fKy4vMbH3ka3HGbM)
+- [Team Retrospectives](https://docs.google.com/spreadsheets/d/19h5MmtfO24D9v-f_K-HWODS8QTwBExz6RZ7spFQkLQA)
 
 ## 🚀 Sprint SM/PO Order
 The Scrum Master (SM) of the current sprint will serve as the Product Owner (PO) in the following sprint.
@@ -59,4 +50,3 @@ The Scrum Master (SM) of the current sprint will serve as the Product Owner (PO)
 
 ## Other
 - [Figma Design File](https://www.figma.com/design/0RQw690x6tWNhUetN93N2F/SwissTravel-v1?node-id=0-1&t=lu0Hw7SuTYEYTrBg-1)
-- [Team Retrospective Sheet Template](https://docs.google.com/spreadsheets/d/19h5MmtfO24D9v-f_K-HWODS8QTwBExz6RZ7spFQkLQA/edit?gid=0#gid=0)
