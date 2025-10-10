@@ -1,1 +1,32 @@
-ye
+## 🚀 Sprint SM/PO Order
+The Scrum Master (SM) of the current sprint will serve as the Product Owner (PO) in the following sprint.
+- **Sprint 1**  
+  - **SM:** Arnaud  
+  - **PO:** —
+- **Sprint 2**  
+  - **SM:** Justin  
+  - **PO:** Arnaud  
+- **Sprint 3**  
+  - **SM:** Lionel  
+  - **PO:** Justin  
+- **Sprint 4**  
+  - **SM:** Dylan  
+  - **PO:** Lionel  
+- **Sprint 5**  
+  - **SM:** Vincent  
+  - **PO:** Dylan  
+- **Sprint 6**  
+  - **SM:** Elliott  
+  - **PO:** Vincent  
+- **Sprint 7**  
+  - **SM:** Adrien  
+  - **PO:** Elliott  
+- **Sprint 8**  
+  - **SM:** Arnaud  
+  - **PO:** Adrien  
+- **Sprint 9**  
+  - **SM:** Justin  
+  - **PO:** Arnaud  
+- **Sprint 10**  
+  - **SM:** Lionel  
+  - **PO:** Justin  
