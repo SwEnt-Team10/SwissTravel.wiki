@@ -6,5 +6,5 @@ Here are each team member's report.
 - [Dylan](https://docs.google.com/spreadsheets/d/19dBoXfaGA4FG1FnhRk2aVA6AcNXNLDvLkT6Li2UiWWg)
 - Elliott
 - Justin
-- Lionel
+- [Lionel](https://docs.google.com/spreadsheets/d/1_RsuJCUvOFmrJXmO-_PxxT8DS9XfJgyDN-_FxpH508M/edit?gid=0#gid=0)
 - [Vincent](https://docs.google.com/spreadsheets/d/1lQaS0ZxRuZElEijaBnbQnde7eYzV9rZ55NNwZSnp1fk/edit?gid=0#gid=0)
