@@ -2,7 +2,7 @@
 Here are each team member's report.
 
 - [Adrien](https://docs.google.com/spreadsheets/d/1DAvu6YDLcbkz31jlfbyGfzZbRMtl9kyztGJMc4gBsLc/edit?usp=sharing)
-- Arnaud
+- [Arnaud](https://docs.google.com/spreadsheets/d/1QhEyK7kUu43l-LTB6oDVBdBogD6fy9LyAhzJqc8o6qg/edit?gid=1710673166#gid=1710673166)
 - [Dylan](https://docs.google.com/spreadsheets/d/19dBoXfaGA4FG1FnhRk2aVA6AcNXNLDvLkT6Li2UiWWg)
 - Elliott
 - Justin
