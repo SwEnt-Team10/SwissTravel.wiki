@@ -20,3 +20,4 @@ Use this page as the entry point to navigate to specific sections.
 - [Figma Design File](https://www.figma.com/design/0RQw690x6tWNhUetN93N2F/SwissTravel-v1?node-id=0-1&t=lu0Hw7SuTYEYTrBg-1)
 - [Architecture Diagram](./Architecture-Diagram)
 - [M1 APK Artifacts](https://github.com/SwEnt-Team10/SwissTravel/actions/workflows/build-m1-apk.yml)
+- [M1 Official Release](https://github.com/SwEnt-Team10/SwissTravel/releases/tag/0.0.1)
