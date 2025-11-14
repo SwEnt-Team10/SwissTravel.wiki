@@ -3,7 +3,7 @@
 
 ### 🚀 Releases
 - [M1 Official Release](https://github.com/SwEnt-Team10/SwissTravel/releases/tag/0.1.0)
-- [M1 Official Release](https://github.com/SwEnt-Team10/SwissTravel/releases/tag/0.2.0)
+- [M2 Official Release](https://github.com/SwEnt-Team10/SwissTravel/releases/tag/0.2.0)
 
 ### 📚 Processes
 - [Code Review Process & Pull Requests](./Code-Review-Process-&-Pull-Requests)
