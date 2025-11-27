@@ -1,6 +1,6 @@
 # 🇨🇭 SwissTravel Wiki
 
-Welcome to the SwissTravel Wiki.  
+Welcome to the SwissTravel Wiki!
 Here you’ll find all releases, decisions, processes, and meeting notes.  
 Use this page as the entry point to navigate to specific sections.  
 
