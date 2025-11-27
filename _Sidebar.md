@@ -11,7 +11,7 @@
 - [Branch Naming Conventions](./Branch-Naming-Conventions) 
 - [Commit Conventions](./Commit-Conventions)
 
-### 🗂 Sprint Ceremonies
+### 🗂 Sprint Spreadsheets
 - [Stand-Up Minutes](https://docs.google.com/spreadsheets/d/1Vf0HkItwvx97RnhWdMernjyStJ2fKy4vMbH3ka3HGbM)
 - [Team Retrospectives](https://docs.google.com/spreadsheets/d/19h5MmtfO24D9v-f_K-HWODS8QTwBExz6RZ7spFQkLQA)
 - [Individual Reports](./Individual-Reports)
