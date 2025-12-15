@@ -1,3 +1,8 @@
+### M3 Diagram
+<img style="max-width:100%; height:auto;" alt="M3ArchitectureDiagram" src="placeholder" />
+
+***
+
 ### M2 Diagram
 <img style="max-width:100%; height:auto;" alt="M2ArchitectureDiagram" src="https://github.com/user-attachments/assets/118d045a-6cbc-4aab-8bc4-976c780a223c" />
 
