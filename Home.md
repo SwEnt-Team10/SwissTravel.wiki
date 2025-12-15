@@ -26,4 +26,4 @@ Use this page as the entry point to navigate to specific sections.
 - [Architecture Diagram](./Architecture-Diagram)
 - [M1 APK Artifacts](https://github.com/SwEnt-Team10/SwissTravel/actions/workflows/build-m1-apk.yml)
 - [M2 APK Artifacts](https://github.com/SwEnt-Team10/SwissTravel/actions/workflows/build-m2-apk.yml)
-- [M2 APK Artifacts](https://github.com/SwEnt-Team10/SwissTravel/actions/workflows/build-m3-apk.yml)
+- [M3 APK Artifacts](https://github.com/SwEnt-Team10/SwissTravel/actions/workflows/build-m3-apk.yml)
