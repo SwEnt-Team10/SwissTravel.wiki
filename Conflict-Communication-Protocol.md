@@ -24,4 +24,4 @@ Schedule a short call (~15 min) with affected developers.
 If needed, one or multiple other teammates can moderate
 
 ### 5. Document the Decision
-Summarize the final resolution in the PR comments. (and the wiki??)
+Summarize the final resolution in the PR comments.
