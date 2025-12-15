@@ -32,7 +32,7 @@ What does the function "`changeId`" actually do in the code? Can you add a short
 ## Pull Requests
 
 A pull request should follow the same convention as a commit message:  
-- The title must start with either **Fix**, **Feat**, or **Chore**.  
+- The title must start with either **fix**, **feat/feature**, or **chore**.  
 - The description can be:
   - A short paragraph, or
   - A list of bullet points.  
