@@ -20,7 +20,7 @@
 
 ### ⚙️ Other
 - [Figma Design File](https://www.figma.com/design/nHtmRuMa7ECwq9hGj1oGWT/M2?node-id=2-2&p=f&t=5ojAr4uWJb20oa8C-0)
-- [Architecture Diagram](./Architecture-Diagram)
+- [Architecture Diagram](./Architecture-Diagrams)
 - [M1 APK Artifacts](https://github.com/SwEnt-Team10/SwissTravel/actions/workflows/build-m1-apk.yml)
 - [M2 APK Artifacts](https://github.com/SwEnt-Team10/SwissTravel/actions/workflows/build-m2-apk.yml)
 - [M3 APK Artifacts](https://github.com/SwEnt-Team10/SwissTravel/actions/workflows/build-m3-apk.yml)
