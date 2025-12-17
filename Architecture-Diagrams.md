@@ -1,5 +1,5 @@
 ### M3 Diagram
-<img style="max-width:100%; height:auto;" alt="M3ArchitectureDiagram" src="placeholder" />
+<img style="max-width:100%; height:auto;" alt="M3ArchitectureDiagram" src="https://github.com/user-attachments/assets/fb979cab-04e2-433a-b745-2a1c076bb775" />
 
 ***
 
