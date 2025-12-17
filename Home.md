@@ -22,7 +22,7 @@ Use this page as the entry point to navigate to specific sections.
 - [Sprint SM/PO Order](./Sprint-SM-PO-Order)
 
 ## ⚙️ Other
-- [Figma Design File](https://www.figma.com/design/nHtmRuMa7ECwq9hGj1oGWT/M2?node-id=2-2&p=f&t=5ojAr4uWJb20oa8C-0)
+- [Figma Design File](https://www.figma.com/design/nHtmRuMa7ECwq9hGj1oGWT/M3)
 - [Architecture Diagram](./Architecture-Diagrams)
 - [M1 APK Artifacts](https://github.com/SwEnt-Team10/SwissTravel/actions/workflows/build-m1-apk.yml)
 - [M2 APK Artifacts](https://github.com/SwEnt-Team10/SwissTravel/actions/workflows/build-m2-apk.yml)
